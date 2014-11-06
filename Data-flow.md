@@ -10,7 +10,7 @@ In order to _move the platform_, the method **movePlatform** of the object **Rob
     board->setPosition(destinationConfiguration);
 
 ## Maintaining stability
-In order for the platform to remain stable after finishing the moving procedure, the method **computeCompliance** of the object **Robot** must be called. The method in turn gets the required maximum torque needed to maintain the platforms current orientation even if external force is applied. The data is then fed to the servos via the **Board::setMaximumTorque** method.
+In order for the platform to remain stable after finishing the moving procedure, the method **computeCompliance** of the object **Robot** must be called. The method in turn gets the required maximum torque needed to maintain the platforms current orientation even if external force is applied. The data is then fed to the servos via the **Board::setTorqueLimit** method.
 
     std::vector<float_type> destinationCompliance = robot->computeCompliance(destinationConfiguration);
     board->setTorqueLimit(destinationCompliance);
