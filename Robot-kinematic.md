@@ -1,0 +1,1 @@
+[Robot kinematic](https://www.dropbox.com/s/t3ha1ek2axniw25/Kinematyka%20robota.pdf?dl=0)
